@@ -1,0 +1,20 @@
+name: "My first Github actions"
+
+on:
+  push:
+    branch:
+      - main
+
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Hello gitty, my name is lokesh"
+
+      - name: Show Current Active
+        run: date
+        
+         
